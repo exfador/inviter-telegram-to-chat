@@ -170,20 +170,14 @@ inviter-tg/
 
 ## 📞 Контакты
 
-<table>
-<tr>
-<td>💬 <b>Автор · заказ кастомного софта</b></td>
-<td><a href="https://t.me/exfador"><img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-exfador-787b.svg" alt="@exfador" align="absmiddle"></a></td>
-</tr>
-<tr>
-<td>📢 <b>Основной канал · новости</b></td>
-<td><a href="https://t.me/coxerhub"><img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-coxerhub-db1b.svg" alt="@coxerhub" align="absmiddle"></a></td>
-</tr>
-<tr>
-<td>💎 <b>Спонсор</b></td>
-<td><a href="https://neversmm.com"><img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-neversmm-com-bee1.svg" alt="neversmm.com" align="absmiddle"></a></td>
-</tr>
-</table>
+<p>💬 <b>Автор · заказ кастомного софта</b><br>
+<a href="https://t.me/exfador"><img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-exfador-787b.svg" alt="@exfador" align="absmiddle"></a></p>
+
+<p>📢 <b>Основной канал · новости</b><br>
+<a href="https://t.me/coxerhub"><img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-coxerhub-db1b.svg" alt="@coxerhub" align="absmiddle"></a></p>
+
+<p>💎 <b>Спонсор</b><br>
+<a href="https://neversmm.com"><img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-neversmm-com-bee1.svg" alt="neversmm.com" align="absmiddle"></a></p>
 
 **Хочешь заказать кастомный софт** (инвайтер, парсер, рассыльщик, бот, чекер, авторег, кликер, что угодно на Pyrogram / Telethon / aiogram / requests / playwright) — **пиши в личку [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-exfador-787b.svg" alt="@exfador" align="absmiddle">](https://t.me/exfador)**.
 
@@ -197,7 +191,8 @@ inviter-tg/
 
 <div align="center">
 
-Сделано с ☕ by [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-exfador-787b.svg" alt="@exfador" align="absmiddle">](https://t.me/exfador) · Спонсор [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-neversmm-com-bee1.svg" alt="neversmm.com" align="absmiddle">](https://neversmm.com)
+Сделано с ☕ by [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-exfador-787b.svg" alt="@exfador" align="absmiddle">](https://t.me/exfador)<br>
+Спонсор&nbsp;[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-neversmm-com-bee1.svg" alt="neversmm.com" align="absmiddle">](https://neversmm.com)
 
 ⭐ **Ставь звезду на гитхабе, если зашло**
 
