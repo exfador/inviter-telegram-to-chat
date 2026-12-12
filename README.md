@@ -1,43 +1,15 @@
+![Telegram · приватность участников](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-inviter-telegram-to-chat.png)
 
+# Приглашения в чаты Telegram
 
-[![Python](https://img.shields.io/badge/python-3.11+-3776AB?logo=python&logoColor=white&style=for-the-badge)](https://www.python.org/)
-[![Pyrogram](https://img.shields.io/badge/Pyrogram-2.0-1c93e3?style=for-the-badge)](https://docs.pyrogram.org/)
-[![License](https://img.shields.io/badge/license-MIT-yellow?style=for-the-badge)](LICENSE)
-[![Telegram](https://img.shields.io/badge/contact-%40exfador-26A5E4?logo=telegram&logoColor=white&style=for-the-badge)](https://t.me/exfador)
+Документация для администраторов групп. Перед приглашением убедитесь, что человек согласился вступить именно в этот чат.
 
----
+> [!IMPORTANT]
+> Публичное имя пользователя не означает согласия на приглашение. Учитывайте отказы и ограничения Telegram. Не публикуйте списки участников или данные аккаунтов.
 
-**Массовый инвайтер пользователей в Telegram-чаты.** Несколько сессий, residential-прокси с ротацией, обработка всех ошибок Pyrogram, заморозка с TTL вместо вечных банов, авто-восстановление после `PeerFlood` — работает 24/7 без вмешательства.
+## Как пригласить участника по его выбору
 
-<table>
-<tr>
-<td align="center" width="33%">
-
-### 💎 Sponsor
-**[neversmm.com](https://neversmm.com)**<br>
-самая дешёвая SMM-накрутка
-
-</td>
-<td align="center" width="33%">
-
-### 👤 Author
-**[@exfador](https://t.me/exfador)**<br>
-заказ кастомного софта
-
-</td>
-<td align="center" width="33%">
-
-### 📢 Channel
-**[@coxerhub](https://t.me/coxerhub)**<br>
-новости и релизы
-
-</td>
-</tr>
-</table>
-
-</div>
-
----
+Сообщите название группы и тему обсуждения. Отправьте ссылку по запросу, чтобы человек мог сам решить, вступать ли в чат.
 
 ## ✨ Возможности
 
