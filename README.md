@@ -42,7 +42,7 @@ pip install -r requirements.txt
 
 ## ⚙️ Конфигурация
 
-Главные настройки в [`config.py`](config.py):
+Главные настройки в [<kbd>config.py</kbd>](config.py):
 
 ```python
 api_id   = 2040
@@ -164,7 +164,7 @@ inviter-tg/
 >
 > ⚡ **Старт заказа от 1 минуты**
 
-### 🔗 https://neversmm.com
+### [<kbd>neversmm.com</kbd>](https://neversmm.com)
 
 ---
 
@@ -173,31 +173,31 @@ inviter-tg/
 <table>
 <tr>
 <td>💬 <b>Автор · заказ кастомного софта</b></td>
-<td><a href="https://t.me/exfador"><code>@exfador</code></a></td>
+<td><a href="https://t.me/exfador"><kbd><code>@exfador</code></kbd></a></td>
 </tr>
 <tr>
 <td>📢 <b>Основной канал · новости</b></td>
-<td><a href="https://t.me/coxerhub"><code>@coxerhub</code></a></td>
+<td><a href="https://t.me/coxerhub"><kbd><code>@coxerhub</code></kbd></a></td>
 </tr>
 <tr>
 <td>💎 <b>Спонсор</b></td>
-<td><a href="https://neversmm.com">neversmm.com</a></td>
+<td><a href="https://neversmm.com"><kbd>neversmm.com</kbd></a></td>
 </tr>
 </table>
 
-**Хочешь заказать кастомный софт** (инвайтер, парсер, рассыльщик, бот, чекер, авторег, кликер, что угодно на Pyrogram / Telethon / aiogram / requests / playwright) — **пиши в личку [@exfador](https://t.me/exfador)**.
+**Хочешь заказать кастомный софт** (инвайтер, парсер, рассыльщик, бот, чекер, авторег, кликер, что угодно на Pyrogram / Telethon / aiogram / requests / playwright) — **пиши в личку [<kbd>@exfador</kbd>](https://t.me/exfador)**.
 
 ---
 
 ## ⚖️ Disclaimer
 
-Софт предоставлен **as is** в образовательных целях. Использование инвайтера может нарушать [Terms of Service Telegram](https://telegram.org/tos) и привести к ограничениям/блокировкам аккаунтов. Ответственность за использование несёт пользователь. Автор не отвечает за заблокированные сессии, потерянные базы и испорченное настроение.
+Софт предоставлен **as is** в образовательных целях. Использование инвайтера может нарушать [<kbd>Terms of Service Telegram</kbd>](https://telegram.org/tos) и привести к ограничениям/блокировкам аккаунтов. Ответственность за использование несёт пользователь. Автор не отвечает за заблокированные сессии, потерянные базы и испорченное настроение.
 
 ---
 
 <div align="center">
 
-Сделано с ☕ by [**@exfador**](https://t.me/exfador) · Спонсор [**neversmm.com**](https://neversmm.com)
+Сделано с ☕ by [<kbd>@exfador</kbd>](https://t.me/exfador) · Спонсор [<kbd>neversmm.com</kbd>](https://neversmm.com)
 
 ⭐ **Ставь звезду на гитхабе, если зашло**
 
