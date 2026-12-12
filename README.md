@@ -146,7 +146,7 @@ inviter-tg/
 
 <div align="center">
 
-[![neversmm.com](https://img.shields.io/badge/neversmm.com-SMM%20panel-FF3366?style=for-the-badge&logoColor=white)](https://neversmm.com)
+[![neversmm.com](https://img.shields.io/badge/neversmm.com-SMM%20panel-B71648?style=for-the-badge&logoColor=white)](https://neversmm.com)
 
 ### **самая дешёвая SMM-биржа в СНГ**
 
