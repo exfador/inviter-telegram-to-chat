@@ -42,7 +42,7 @@ pip install -r requirements.txt
 
 ## ⚙️ Конфигурация
 
-Главные настройки в [<kbd>config.py</kbd>](config.py):
+Главные настройки в [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-config-py-3d4c.svg" alt="config.py" align="middle">](config.py):
 
 ```python
 api_id   = 2040
@@ -164,7 +164,7 @@ inviter-tg/
 >
 > ⚡ **Старт заказа от 1 минуты**
 
-### [<kbd>neversmm.com</kbd>](https://neversmm.com)
+### [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-neversmm-com-bee1.svg" alt="neversmm.com" align="middle">](https://neversmm.com)
 
 ---
 
@@ -173,31 +173,31 @@ inviter-tg/
 <table>
 <tr>
 <td>💬 <b>Автор · заказ кастомного софта</b></td>
-<td><a href="https://t.me/exfador"><kbd><code>@exfador</code></kbd></a></td>
+<td><a href="https://t.me/exfador"><img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-exfador-787b.svg" alt="@exfador" align="middle"></a></td>
 </tr>
 <tr>
 <td>📢 <b>Основной канал · новости</b></td>
-<td><a href="https://t.me/coxerhub"><kbd><code>@coxerhub</code></kbd></a></td>
+<td><a href="https://t.me/coxerhub"><img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-coxerhub-db1b.svg" alt="@coxerhub" align="middle"></a></td>
 </tr>
 <tr>
 <td>💎 <b>Спонсор</b></td>
-<td><a href="https://neversmm.com"><kbd>neversmm.com</kbd></a></td>
+<td><a href="https://neversmm.com"><img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-neversmm-com-bee1.svg" alt="neversmm.com" align="middle"></a></td>
 </tr>
 </table>
 
-**Хочешь заказать кастомный софт** (инвайтер, парсер, рассыльщик, бот, чекер, авторег, кликер, что угодно на Pyrogram / Telethon / aiogram / requests / playwright) — **пиши в личку [<kbd>@exfador</kbd>](https://t.me/exfador)**.
+**Хочешь заказать кастомный софт** (инвайтер, парсер, рассыльщик, бот, чекер, авторег, кликер, что угодно на Pyrogram / Telethon / aiogram / requests / playwright) — **пиши в личку [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-exfador-787b.svg" alt="@exfador" align="middle">](https://t.me/exfador)**.
 
 ---
 
 ## ⚖️ Disclaimer
 
-Софт предоставлен **as is** в образовательных целях. Использование инвайтера может нарушать [<kbd>Terms of Service Telegram</kbd>](https://telegram.org/tos) и привести к ограничениям/блокировкам аккаунтов. Ответственность за использование несёт пользователь. Автор не отвечает за заблокированные сессии, потерянные базы и испорченное настроение.
+Софт предоставлен **as is** в образовательных целях. Использование инвайтера может нарушать [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-pravila-telegram-96e2.svg" alt="правила Telegram" align="middle">](https://telegram.org/tos) и привести к ограничениям/блокировкам аккаунтов. Ответственность за использование несёт пользователь. Автор не отвечает за заблокированные сессии, потерянные базы и испорченное настроение.
 
 ---
 
 <div align="center">
 
-Сделано с ☕ by [<kbd>@exfador</kbd>](https://t.me/exfador) · Спонсор [<kbd>neversmm.com</kbd>](https://neversmm.com)
+Сделано с ☕ by [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-exfador-787b.svg" alt="@exfador" align="middle">](https://t.me/exfador) · Спонсор [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/text-neversmm-com-bee1.svg" alt="neversmm.com" align="middle">](https://neversmm.com)
 
 ⭐ **Ставь звезду на гитхабе, если зашло**
 
