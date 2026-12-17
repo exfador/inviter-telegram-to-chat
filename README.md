@@ -1,5 +1,3 @@
-![Telegram · приватность участников](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-inviter-telegram-to-chat.png)
-
 # Приглашения в чаты Telegram
 
 Документация для администраторов групп. Перед приглашением убедитесь, что человек согласился вступить именно в этот чат.
